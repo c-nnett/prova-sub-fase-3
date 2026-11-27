@@ -244,6 +244,23 @@
 					</execution>
 				</executions>
 			</plugin>
+			<!-- Documentação técnica: ./mvnw javadoc:javadoc gera o HTML em target/reports/apidocs, publicado no
+			     GitHub Pages pelo workflow javadoc.yml. A versão vem do parent do Spring Boot. -->
+			<plugin>
+				<groupId>org.apache.maven.plugins</groupId>
+				<artifactId>maven-javadoc-plugin</artifactId>
+				<configuration>
+					<doctitle>AgendaBeleza API ${project.version}</doctitle>
+					<windowtitle>AgendaBeleza API</windowtitle>
+					<show>protected</show>
+					<encoding>UTF-8</encoding>
+					<docencoding>UTF-8</docencoding>
+					<charset>UTF-8</charset>
+					<locale>pt_BR</locale>
+					<doclint>all,-missing</doclint>
+					<quiet>true</quiet>
+				</configuration>
+			</plugin>
 			<plugin>
 				<groupId>org.jacoco</groupId>
 				<artifactId>jacoco-maven-plugin</artifactId>
