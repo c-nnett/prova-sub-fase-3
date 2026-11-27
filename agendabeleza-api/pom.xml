@@ -252,7 +252,7 @@
 				<configuration>
 					<doctitle>AgendaBeleza API ${project.version}</doctitle>
 					<windowtitle>AgendaBeleza API</windowtitle>
-					<show>protected</show>
+					<show>package</show>
 					<encoding>UTF-8</encoding>
 					<docencoding>UTF-8</docencoding>
 					<charset>UTF-8</charset>
