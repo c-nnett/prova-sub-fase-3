@@ -8,6 +8,9 @@ import br.com.fiap.agendabeleza.api.agendamentos.domain.Agendamento;
 import br.com.fiap.agendabeleza.api.agendamentos.domain.StatusAgendamento;
 import io.swagger.v3.oas.annotations.media.Schema;
 
+/**
+ * Agendamento como foi gravado, com os instantes em UTC e o intervalo semiaberto {@code [inicio, fim)}.
+ */
 public record AgendamentoResponse(
 		UUID id,
 		UUID clienteId,

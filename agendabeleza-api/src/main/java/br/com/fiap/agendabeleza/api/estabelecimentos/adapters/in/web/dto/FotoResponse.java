@@ -4,6 +4,9 @@ import java.util.UUID;
 
 import br.com.fiap.agendabeleza.api.estabelecimentos.domain.FotoEstabelecimento;
 
+/**
+ * Foto do estabelecimento, com a posição dela na galeria.
+ */
 public record FotoResponse(UUID id, String url, int ordem) {
 
 	public static FotoResponse de(FotoEstabelecimento foto) {

@@ -35,6 +35,10 @@ import io.swagger.v3.oas.annotations.Parameter;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
 
+/**
+ * Rotas do perfil dos profissionais: cadastro, especialidades, serviços com tarifa e jornada semanal. As
+ * alterações são do gestor do estabelecimento ou do próprio profissional.
+ */
 @RestController
 @RequestMapping("/api/v1")
 @Tag(name = "Profissionais", description = "Perfil, especialidades, serviços com tarifa e jornada semanal")

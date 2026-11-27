@@ -9,6 +9,9 @@ import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Size;
 
+/**
+ * Corpo de {@code POST /api/v1/agendamentos}. O fim do atendimento é calculado pela duração do serviço.
+ */
 public record AgendamentoRequest(
 		@NotNull UUID profissionalId,
 		@NotNull UUID servicoId,

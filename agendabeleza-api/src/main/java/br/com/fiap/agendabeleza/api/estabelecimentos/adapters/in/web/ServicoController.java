@@ -29,6 +29,10 @@ import io.swagger.v3.oas.annotations.Parameter;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
 
+/**
+ * Rotas dos serviços oferecidos por um estabelecimento. Cadastrar e atualizar são só do gestor; a listagem é
+ * pública.
+ */
 @RestController
 @RequestMapping("/api/v1/estabelecimentos/{estabelecimentoId}/servicos")
 @Tag(name = "Serviços", description = "Serviços oferecidos pelos estabelecimentos")

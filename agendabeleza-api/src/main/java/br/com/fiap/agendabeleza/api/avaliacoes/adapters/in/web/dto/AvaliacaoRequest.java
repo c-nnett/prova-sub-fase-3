@@ -6,6 +6,10 @@ import jakarta.validation.constraints.Min;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Size;
 
+/**
+ * Corpo de {@code POST /api/v1/agendamentos/{agendamentoId}/avaliacao}: notas de 1 a 5 para o estabelecimento e
+ * para o profissional, com comentário opcional.
+ */
 public record AvaliacaoRequest(
 		@NotNull @Min(1) @Max(5)
 		@Schema(description = "Nota para o estabelecimento, de 1 a 5", example = "5")

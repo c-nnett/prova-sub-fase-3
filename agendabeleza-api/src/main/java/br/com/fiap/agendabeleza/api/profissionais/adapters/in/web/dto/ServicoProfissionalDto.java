@@ -10,6 +10,9 @@ import jakarta.validation.constraints.DecimalMin;
 import jakarta.validation.constraints.Digits;
 import jakarta.validation.constraints.NotNull;
 
+/**
+ * Serviço que o profissional executa, com a tarifa dele.
+ */
 public record ServicoProfissionalDto(
 		@NotNull UUID servicoId,
 		@DecimalMin("0.00") @Digits(integer = 8, fraction = 2)

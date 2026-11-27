@@ -6,6 +6,9 @@ import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Size;
 
+/**
+ * Corpo da atualização do perfil, que também ativa ou desativa o profissional.
+ */
 public record AtualizarProfissionalRequest(
 		@NotBlank @Size(max = 120) @Schema(example = "Ana Souza") String nome,
 		@NotBlank @Email @Size(max = 180) @Schema(example = "ana@salao.com") String email,

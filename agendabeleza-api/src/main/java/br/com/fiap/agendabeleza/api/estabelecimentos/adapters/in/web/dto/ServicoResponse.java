@@ -6,6 +6,9 @@ import java.util.UUID;
 import br.com.fiap.agendabeleza.api.estabelecimentos.domain.CategoriaServico;
 import br.com.fiap.agendabeleza.api.estabelecimentos.domain.Servico;
 
+/**
+ * Serviço do estabelecimento, como foi gravado.
+ */
 public record ServicoResponse(
 		UUID id,
 		UUID estabelecimentoId,

@@ -36,6 +36,10 @@ import io.swagger.v3.oas.annotations.Parameter;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
 
+/**
+ * Rotas do cadastro de estabelecimentos: dados cadastrais, horários de funcionamento e fotos. As alterações
+ * são só do gestor, identificado pelo cabeçalho {@code X-Usuario-Id}.
+ */
 @RestController
 @RequestMapping("/api/v1/estabelecimentos")
 @Tag(name = "Estabelecimentos", description = "Cadastro, horários de funcionamento e fotos")

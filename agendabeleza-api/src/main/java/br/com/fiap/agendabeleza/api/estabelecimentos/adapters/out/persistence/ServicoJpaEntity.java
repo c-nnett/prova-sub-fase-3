@@ -18,6 +18,9 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 
+/**
+ * Mapeamento JPA da tabela {@code servico}. O domínio usa {@code Servico}; a conversão fica no adaptador.
+ */
 @Entity
 @Table(name = "servico")
 @Getter

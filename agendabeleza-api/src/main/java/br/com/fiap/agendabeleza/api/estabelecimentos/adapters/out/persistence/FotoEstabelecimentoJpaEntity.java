@@ -13,6 +13,9 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 
+/**
+ * Mapeamento JPA da tabela {@code foto_estabelecimento}, filha do estabelecimento.
+ */
 @Entity
 @Table(name = "foto_estabelecimento")
 @Getter

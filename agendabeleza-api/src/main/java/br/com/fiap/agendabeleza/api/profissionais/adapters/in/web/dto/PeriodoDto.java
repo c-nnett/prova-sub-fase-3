@@ -9,6 +9,9 @@ import br.com.fiap.agendabeleza.api.profissionais.domain.PeriodoTrabalho;
 import io.swagger.v3.oas.annotations.media.Schema;
 import jakarta.validation.constraints.NotNull;
 
+/**
+ * Período da jornada semanal de um profissional, no fuso do estabelecimento.
+ */
 public record PeriodoDto(
 		@NotNull @Schema(example = "MONDAY") DayOfWeek diaSemana,
 		@NotNull @JsonFormat(pattern = "HH:mm") @Schema(type = "string", example = "09:00") LocalTime inicio,

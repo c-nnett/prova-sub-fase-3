@@ -11,6 +11,9 @@ import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Positive;
 import jakarta.validation.constraints.Size;
 
+/**
+ * Corpo do cadastro de um serviço: nome, categoria, duração e preço base.
+ */
 public record ServicoRequest(
 		@NotBlank @Size(max = 120) String nome,
 		String descricao,
