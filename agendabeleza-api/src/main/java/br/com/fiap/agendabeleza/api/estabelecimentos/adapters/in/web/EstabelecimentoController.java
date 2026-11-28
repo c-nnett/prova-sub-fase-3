@@ -67,7 +67,9 @@ class EstabelecimentoController {
 	}
 
 	@PostMapping
-	@Operation(summary = "Cadastra um estabelecimento", description = "O usuário informado passa a ser o gestor.")
+	@Operation(summary = "Cadastra um estabelecimento", description = "O usuário informado passa a ser o gestor. "
+			+ "Responde 400 com corpo inválido ou sem o cabeçalho do usuário e 422 se uma regra do cadastro for violada, "
+			+ "como fuso inválido ou horário de funcionamento repetido.")
 	ResponseEntity<EstabelecimentoResponse> cadastrar(
 			@Parameter(description = DESCRICAO_USUARIO) @RequestHeader(USUARIO) UUID usuarioId,
 			@Valid @RequestBody EstabelecimentoRequest requisicao) {
@@ -79,13 +81,15 @@ class EstabelecimentoController {
 	}
 
 	@GetMapping("/{id}")
-	@Operation(summary = "Consulta os detalhes de um estabelecimento")
+	@Operation(summary = "Consulta os detalhes de um estabelecimento",
+			description = "Consulta pública. Responde 404 se o estabelecimento não existir.")
 	EstabelecimentoResponse consultar(@PathVariable UUID id) {
 		return EstabelecimentoResponse.de(consultar.executar(id));
 	}
 
 	@PutMapping("/{id}")
-	@Operation(summary = "Atualiza os dados cadastrais", description = "Somente o gestor do estabelecimento.")
+	@Operation(summary = "Atualiza os dados cadastrais", description = "Somente o gestor do estabelecimento. "
+			+ "Responde 400 com corpo inválido ou sem o cabeçalho do usuário, 403 para quem não é o gestor, 404 se o estabelecimento não existir e 422 se uma regra do cadastro for violada.")
 	EstabelecimentoResponse atualizar(
 			@PathVariable UUID id,
 			@Parameter(description = DESCRICAO_USUARIO) @RequestHeader(USUARIO) UUID usuarioId,
@@ -97,7 +101,8 @@ class EstabelecimentoController {
 
 	@PutMapping("/{id}/horarios")
 	@Operation(summary = "Define os horários de funcionamento",
-			description = "Substitui todos os horários. Dia ausente significa fechado. Somente o gestor.")
+			description = "Substitui todos os horários. Dia ausente significa fechado. Somente o gestor. "
+					+ "Responde 400 com corpo inválido ou sem o cabeçalho do usuário, 403 para quem não é o gestor, 404 se o estabelecimento não existir e 422 para dia repetido ou fechamento antes da abertura.")
 	List<HorarioDto> definirHorarios(
 			@PathVariable UUID id,
 			@Parameter(description = DESCRICAO_USUARIO) @RequestHeader(USUARIO) UUID usuarioId,
@@ -108,7 +113,8 @@ class EstabelecimentoController {
 	}
 
 	@PostMapping("/{id}/fotos")
-	@Operation(summary = "Adiciona uma foto", description = "A foto é informada como URL pública. Somente o gestor.")
+	@Operation(summary = "Adiciona uma foto", description = "A foto é informada como URL pública. Somente o gestor. "
+			+ "Responde 400 com corpo inválido ou sem o cabeçalho do usuário, 403 para quem não é o gestor, 404 se o estabelecimento não existir e 422 para URL sem http:// ou https:// ou acima do limite de fotos.")
 	ResponseEntity<FotoResponse> adicionarFoto(
 			@PathVariable UUID id,
 			@Parameter(description = DESCRICAO_USUARIO) @RequestHeader(USUARIO) UUID usuarioId,
@@ -120,7 +126,9 @@ class EstabelecimentoController {
 	}
 
 	@DeleteMapping("/{id}/fotos/{fotoId}")
-	@Operation(summary = "Remove uma foto", description = "As fotos restantes são reordenadas. Somente o gestor.")
+	@Operation(summary = "Remove uma foto", description = "As fotos restantes são reordenadas. Somente o gestor. "
+			+ "Responde 400 sem o cabeçalho do usuário, 403 para quem não é o gestor e 404 se o estabelecimento ou a "
+			+ "foto não existirem.")
 	ResponseEntity<Void> removerFoto(
 			@PathVariable UUID id,
 			@PathVariable UUID fotoId,
