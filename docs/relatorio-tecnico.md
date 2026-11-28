@@ -172,6 +172,12 @@ reservas distintas.
   workflow `Deploy` entra na VPS por SSH, com um usuário dedicado, e roda o Terraform, que troca só o contêiner da
   API e confere `/actuator/health`.
 
+**Integração com calendários verificada na nuvem.** A agenda de uma profissional de demonstração foi assinada no
+Google Calendar pela URL gerada no endereço público. Os agendamentos apareceram com o serviço, o horário no fuso de
+Brasília e o endereço do salão. Os eventos pessoais, o nome e a foto da conta foram tarjados.
+
+![Agenda da profissional assinada no Google Calendar](../artefatos/evidencias-google-calendar.png)
+
 ## 7. Desafios e soluções
 
 | Desafio | Solução |
