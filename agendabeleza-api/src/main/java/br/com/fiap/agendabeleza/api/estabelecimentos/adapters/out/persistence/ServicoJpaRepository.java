@@ -5,6 +5,9 @@ import java.util.UUID;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 
+/**
+ * Consultas da tabela {@code servico}, usadas pelo adaptador que implementa o repositório de serviços.
+ */
 interface ServicoJpaRepository extends JpaRepository<ServicoJpaEntity, UUID> {
 
 	List<ServicoJpaEntity> findByEstabelecimentoIdOrderByNome(UUID estabelecimentoId);

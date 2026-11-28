@@ -10,6 +10,9 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 
+/**
+ * Mapeamento JPA da tabela {@code especialidade}, o catálogo carregado pelas migrações.
+ */
 @Entity
 @Table(name = "especialidade")
 @Getter

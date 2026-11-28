@@ -6,69 +6,52 @@ Documentos relacionados: [Planejamento de Desenvolvimento](planejamento-de-desen
 
 ## 1. Situação atual
 
-Atualizado em: -
+Atualizado em: 28/11/2026
 
 | Indicador | Planejado até a data | Realizado | Desvio |
 |---|---|---|---|
-| Horas acumuladas | - | 0h | - |
-| Tarefas concluídas | - | 0 de 86 | - |
-| Dias com "Pronto quando" atendido | - | 0 de 28 | - |
-| Funcionalidades concluídas | - | 0 de 7 | - |
+| Horas acumuladas | 34 h | 35 h 27 min | +1 h 27 min |
+| Tarefas concluídas | 37 | 36 de 37 | -1 (envio do PDF, pelo autor) |
+| Dias com "Pronto quando" atendido | 10 | 9 de 10 | -1 (29/11 depende do envio) |
+| Funcionalidades concluídas | 7 | 7 de 7 | 0 |
 
-**Tendência:** sem registros até o momento.
+**Tendência:** as funcionalidades 4, 5 e 7, a carga e o deploy foram adiantados em um a dois dias. Isso deixou o dia 27/11 para o deploy automático, fora do plano, e o 28/11 para a documentação da entrega.
 
 **Status usados nas tabelas:** Pendente, Concluído, Parcial, Não realizado. O desvio é sempre realizado menos planejado: negativo indica atraso.
 
 ## 2. Acompanhamento diário
 
-Horas e tarefas planejadas vêm da seção 4 do planejamento. Horas extras nos feriados de 02/11 e 20/11 contam como folga para o cronograma.
+Horas e tarefas planejadas vêm da seção 4 do planejamento revisado em 20/11 (o cronograma original, de 02/11, foi substituído). Várias metas foram feitas antes do dia planejado; aqui cada uma conta no dia em que estava planejada, e o diário (seção 6) registra a data real.
 
 | Data | Entrega planejada | Horas plan. | Horas plan. acum. | Horas real. | Tarefas plan. | Tarefas feitas | Pronto quando | Status |
 |---|---|---:|---:|---:|---:|---:|---|---|
-| Seg 02/11 | Projeto iniciado | 2 | 2 | - | 3 | - | - | Pendente |
-| Ter 03/11 | Qualidade automatizada | 2 | 4 | - | 3 | - | - | Pendente |
-| Qua 04/11 | Domínio de usuário | 2 | 6 | - | 3 | - | - | Pendente |
-| Qui 05/11 | Autenticação | 2 | 8 | - | 3 | - | - | Pendente |
-| Sex 06/11 | Domínio de estabelecimento | 2 | 10 | - | 2 | - | - | Pendente |
-| Sáb 07/11 | API de estabelecimentos | 5,5 | 15,5 | - | 3 | - | - | Pendente |
-| Dom 08/11 | Fotos e BDD (**M1**) | 5,5 | 21 | - | 5 | - | - | Pendente |
-| Seg 09/11 | Domínio de profissional | 2 | 23 | - | 2 | - | - | Pendente |
-| Ter 10/11 | API de profissional | 2 | 25 | - | 2 | - | - | Pendente |
-| Qua 11/11 | Cálculo de horários livres | 2 | 27 | - | 2 | - | - | Pendente |
-| Qui 12/11 | API de disponibilidade | 2 | 29 | - | 3 | - | - | Pendente |
-| Sex 13/11 | Domínio de agendamento | 2 | 31 | - | 2 | - | - | Pendente |
-| Sáb 14/11 | Criar agendamento | 5,5 | 36,5 | - | 4 | - | - | Pendente |
-| Dom 15/11 | Gestão e painel (**M2**) | 5,5 | 42 | - | 4 | - | - | Pendente |
-| Seg 16/11 | Confirmações | 2 | 44 | - | 3 | - | - | Pendente |
-| Ter 17/11 | Lembretes | 2 | 46 | - | 3 | - | - | Pendente |
-| Qua 18/11 | Domínio de avaliação | 2 | 48 | - | 2 | - | - | Pendente |
-| Qui 19/11 | API de avaliações | 2 | 50 | - | 4 | - | - | Pendente |
-| Sex 20/11 | Busca básica | 2 | 52 | - | 2 | - | - | Pendente |
-| Sáb 21/11 | Filtros avançados e OAuth2 | 5,5 | 57,5 | - | 3 | - | - | Pendente |
-| Dom 22/11 | Sincronização (**M3**) | 5,5 | 63 | - | 4 | - | - | Pendente |
-| Seg 23/11 | Primeira medição de carga | 2 | 65 | - | 3 | - | - | Pendente |
-| Ter 24/11 | Ajustes de performance | 2 | 67 | - | 3 | - | - | Pendente |
-| Qua 25/11 | Infraestrutura base | 2 | 69 | - | 3 | - | - | Pendente |
-| Qui 26/11 | Aplicação no ECS | 2 | 71 | - | 3 | - | - | Pendente |
-| Sex 27/11 | Validação na nuvem (**Congelamento**) | 2 | 73 | - | 3 | - | - | Pendente |
-| Sáb 28/11 | Documentação e Relatório (**M4**) | 5,5 | 78,5 | - | 5 | - | - | Pendente |
-| Dom 29/11 | Revisão e envio (**Entrega**) | 5,5 | 84 | - | 4 | - | - | Pendente |
+| Sex 20/11 | Fundação (**M0**) | 2 h | 2 h | 2 h 11 min | 5 | 5 | Atendido | Concluído |
+| Sáb 21/11 | CI e estabelecimentos | 5,5 h | 7,5 h | 5 h 32 min | 4 | 4 | Atendido | Concluído |
+| Dom 22/11 | Profissionais e horários livres (**M1**) | 5,5 h | 13 h | 5 h 43 min | 5 | 5 | Atendido | Concluído |
+| Seg 23/11 | Criar agendamento | 2 h | 15 h | 2 h 10 min | 3 | 3 | Atendido | Concluído |
+| Ter 24/11 | Gestão e painel | 2 h | 17 h | 2 h 10 min | 2 | 2 | Atendido | Concluído |
+| Qua 25/11 | Confirmações e lembretes (**M2**) | 2 h | 19 h | 2 h 07 min | 4 | 4 | Atendido | Concluído |
+| Qui 26/11 | Avaliações | 2 h | 21 h | 2 h 16 min | 3 | 3 | Atendido | Concluído |
+| Sex 27/11 | Busca e filtros | 2 h | 23 h | 2 h 02 min | 2 | 2 | Atendido | Concluído |
+| Sáb 28/11 | Calendário, carga e nuvem (**M3** e congelamento) | 5,5 h | 28,5 h | 5 h 34 min | 5 | 5 | Atendido | Concluído |
+| Dom 29/11 | Documentação, Relatório e envio (**Entrega**) | 5,5 h | 34 h | 5 h 42 min | 4 | 3 | Pendente (envio pelo autor) | Parcial |
+| **Total** | | **34 h** | | **35 h 27 min** | **37** | **36** | | |
 
 ## 3. Métricas
 
 ### 3.1 Qualidade
 
-Cada métrica passa a ser medida na data indicada, conforme a lista de conferência do planejamento.
+Medição de 28/11/2026, na branch `issue-2911` (`./mvnw clean verify`) e no SonarCloud.
 
-| Métrica | Meta | Fonte | Medir a partir de | Último valor | Data da medição |
-|---|---|---|---|---|---|
-| CI | Verde na `main` | GitHub Actions | 03/11 | - | - |
-| Regras de arquitetura | Sem violações | ArchUnit | 03/11 | - | - |
-| Cobertura de `domain` e `application` | 80% ou mais | JaCoCo | 04/11 | - | - |
-| Ciclo de TDD | Commit `test:` antes de `feat:` | Histórico do Git | 04/11 | - | - |
-| Análise estática | Sem novos problemas críticos e quality gate aprovado | SonarCloud, Checkstyle, SpotBugs | 03/11 | - | - |
-| Testes integrados | Todos passando no CI | Testcontainers, WireMock | 07/11 | - | - |
-| Cenários BDD | Fluxo principal de cada funcionalidade coberto | Cucumber, RestAssured | 08/11 | - | - |
+| Métrica | Meta | Fonte | Último valor | Data da medição |
+|---|---|---|---|---|
+| CI | Verde na `master` | GitHub Actions | Verde | 28/11 |
+| Regras de arquitetura | Sem violações | ArchUnit | 8 regras, 0 violações | 28/11 |
+| Cobertura de `domain` e `application` | 80% ou mais | JaCoCo | Mínimo 94,6% (`calendario.domain`); total do projeto 98,9% | 28/11 |
+| Ciclo de TDD | Commit `test:` antes de `feat:` | Histórico do Git | 42 commits `test:` e 34 `feat:` | 28/11 |
+| Análise estática | Quality gate aprovado | SonarCloud | Aprovado: 0 bugs, 0 vulnerabilidades, 1 code smell, 0,3% de duplicação | 28/11 |
+| Testes integrados | Todos passando no CI | Testcontainers | 737 testes no total, todos passando | 28/11 |
+| Cenários BDD | Fluxo principal de cada funcionalidade coberto | Cucumber, RestAssured | 13 cenários em 3 features | 28/11 |
 
 ### 3.2 Carga
 
@@ -87,22 +70,21 @@ A carga não é repetida na plataforma gratuita: os limites de CPU, memória e h
 
 | Marco | Data planejada | Resultado esperado | Data real | Status |
 |---|---|---|---|---|
-| **M1** | 08/11 | CI completo, autenticação e cadastro de estabelecimentos funcionando | - | Pendente |
-| **M2** | 15/11 | Perfil de profissionais, agendamento sem conflito e painel prontos | - | Pendente |
-| **M3** | 22/11 | As 7 funcionalidades do enunciado completas | - | Pendente |
-| **Congelamento** | 27/11 | Sistema na AWS. A partir daqui, somente correções | - | Pendente |
-| **M4** | 28/11 | Documentação, Relatório e PDF final prontos | - | Pendente |
-| **Entrega** | 29/11 | PDF revisado e enviado | - | Pendente |
+| **M0** | 20/11 | Projeto sobe com Docker Compose, e as regras ArchUnit rodam | 20/11 | Concluído |
+| **M1** | 22/11 | CI completo e funcionalidades 1 e 2, com horários livres e primeira feature BDD | 22/11 | Concluído |
+| **M2** | 25/11 | Funcionalidades 3 e 6: agendamento, painel, confirmações e lembretes | 25/11 | Concluído |
+| **M3 e congelamento** | 28/11 | As 7 funcionalidades, carga medida e sistema na nuvem | 27/11 | Concluído |
+| **Entrega** | 29/11 | PDF revisado e enviado até as 14h | - | Pendente (envio pelo autor) |
 
 | Funcionalidade | Data planejada | Data real | Status |
 |---|---|---|---|
-| 1. Cadastro de estabelecimentos | 08/11 | - | Pendente |
-| 2. Perfil de profissionais | 12/11 | - | Pendente |
-| 3. Agendamento, confirmações e lembretes | 17/11 | - | Pendente |
-| 4. Avaliações e comentários | 19/11 | - | Pendente |
-| 5. Busca e filtragem | 21/11 | - | Pendente |
-| 6. Gerenciamento de agendamentos | 15/11 | - | Pendente |
-| 7. Integração com calendários | 22/11 | - | Pendente |
+| 1. Cadastro de estabelecimentos | 21/11 | 21/11 | Concluído |
+| 2. Perfil de profissionais | 22/11 | 22/11 | Concluído |
+| 3. Agendamento, confirmações e lembretes | 25/11 | 25/11 | Concluído |
+| 4. Avaliações e comentários | 26/11 | 25/11 | Concluído |
+| 5. Busca e filtragem | 27/11 | 26/11 | Concluído |
+| 6. Gerenciamento de agendamentos | 24/11 | 25/11 | Concluído |
+| 7. Integração com calendários | 28/11 | 27/11 (feed em 26/11; assinatura no Google em 27/11) | Concluído |
 
 ## 5. Mudanças no plano
 
@@ -147,7 +129,7 @@ Um registro por dia, do mais antigo para o mais recente, seguindo o modelo abaix
 ### 23/11 (segunda): criar agendamento
 
 **Resultado:** Concluído
-**Horas:** a preencher, de 2 h planejadas
+**Horas:** 2 h 10 min de 2 h planejadas
 **Tarefas:** 3 de 3 planejadas
 **Pronto quando:** atendido. Um agendamento em horário ocupado é recusado com 409, pela API e em 10 reservas simultâneas (1 aceita, 9 recusadas)
 
@@ -164,7 +146,7 @@ Um registro por dia, do mais antigo para o mais recente, seguindo o modelo abaix
 - Correções da revisão de código: 409 para versão desatualizada, índice para a consulta de ocupações, histórico gravado sem SELECT prévio e mensagens padronizadas.
 
 **Métricas do dia**
-- Testes: a preencher com o total do CI.
+- Testes: 397 no CI da `master` ao fim do dia (run 45311049601), todos passando.
 - Cobertura de `agendamentos`: 100% das linhas nos casos de uso e 99% no domínio (meta de 80%).
 
 **Desafios e soluções**
@@ -183,7 +165,7 @@ Um registro por dia, do mais antigo para o mais recente, seguindo o modelo abaix
 ### 24/11 (terça): gestão de agendamentos (1ª meta do dia)
 
 **Resultado:** Parcial (1 de 2 metas do dia; o painel segue pendente)
-**Horas:** a preencher, de 2 h planejadas para o dia
+**Horas:** 1 h 07 min da 1ª meta (o dia 24/11 somou 2 h 10 min de 2 h planejadas, com o painel)
 **Tarefas:** 1 de 2 planejadas
 **Pronto quando:** atendido para a gestão. Toda transição fora do diagrama é recusada com 422, e cada ação grava uma linha em `agendamento_historico`. O painel ainda não existe
 
@@ -223,7 +205,7 @@ Um registro por dia, do mais antigo para o mais recente, seguindo o modelo abaix
 ### 25/11 (quarta): painel do estabelecimento (2ª meta de 24/11, branch `issue-2411`)
 
 **Resultado:** Concluído, com um dia de atraso. **Funcionalidade 6 pronta.** As notificações de 25/11 seguem em paralelo na branch `issue-2511`, com registro próprio
-**Horas:** a preencher
+**Horas:** 1 h 03 min da 2ª meta de 24/11 (o dia somou 2 h 10 min de 2 h planejadas)
 **Tarefas:** 1 de 1 (a meta pendente de 24/11)
 **Pronto quando:** atendido nos testes. O painel lê direto dos agendamentos gravados, e o caso de uso comprova que um agendamento novo no período aparece no resumo. A verificação manual pelo Swagger ainda não foi feita
 
@@ -259,7 +241,7 @@ Um registro por dia, do mais antigo para o mais recente, seguindo o modelo abaix
 ### 25/11 (quarta): confirmações e lembretes (branch `issue-2511`). Marco M2
 
 **Resultado:** Concluído. **Funcionalidade 3 pronta.**
-**Horas:** a preencher, de 2 h planejadas
+**Horas:** 2 h 07 min de 2 h planejadas
 **Tarefas:** 4 de 4 planejadas
 **Pronto quando:** atendido. No Mailpit do Docker Compose, uma reserva seguida de cancelamento gerou os 4 e-mails esperados (confirmação e cancelamento, para cliente e profissional), com remetente e acentos corretos. No `NotificacoesPorEmailTest`, com PostgreSQL e SMTP reais, o agendamento cancelado não recebe lembrete, o mantido recebe, e uma nova rodada não reenvia nada
 
@@ -310,7 +292,7 @@ Um registro por dia, do mais antigo para o mais recente, seguindo o modelo abaix
 ### 26/11 (quinta): avaliações (feita em 25/11, adiantada; branch `issue-2611`)
 
 **Resultado:** Concluído um dia antes do planejado. **Funcionalidade 4 pronta**
-**Horas:** a preencher, de 2 h planejadas
+**Horas:** 2 h 16 min de 2 h planejadas
 **Tarefas:** 3 de 3
 **Pronto quando:** atendido, comprovado pela feature BDD. Depois de uma avaliação, a nota média do salão e a da profissional mudam, e a segunda avaliação do mesmo atendimento é recusada com 422
 
@@ -352,7 +334,7 @@ Um registro por dia, do mais antigo para o mais recente, seguindo o modelo abaix
 ### 27/11 (sexta): busca e filtros (feita em 26/11, adiantada, em duas metas; branch `issue-2711`)
 
 **Resultado:** Concluído um dia antes do planejado. **Funcionalidade 5 pronta**
-**Horas:** a preencher, de 2 h planejadas para o dia
+**Horas:** 2 h 02 min de 2 h planejadas para o dia
 **Tarefas:** 2 de 2
 **Pronto quando:** atendido. Os filtros funcionam combinados, inclusive a disponibilidade, e a resposta é paginada, comprovado pelo `BuscaPersistenciaTest`
 
@@ -403,7 +385,7 @@ Um registro por dia, do mais antigo para o mais recente, seguindo o modelo abaix
 ### 28/11 (sábado): feed `.ics` do calendário (1ª meta do dia, feita em 26/11, adiantada; branch `issue-2811`)
 
 **Resultado:** Concluído no código e verificado no Docker Compose local. **Funcionalidade 7 pronta**, com uma pendência: a assinatura no Google Calendar
-**Horas:** a preencher, de 1,5 h planejadas para a meta
+**Horas:** 1 h 31 min de 1,5 h planejadas para a meta
 **Tarefas:** 1 de 1, com a verificação no Google adiada para depois do deploy
 **Pronto quando:** atendido em parte. O feed sai em iCalendar válido, por profissional e por cliente, com token secreto. Falta ver os eventos no Google Calendar
 
@@ -462,7 +444,7 @@ Um registro por dia, do mais antigo para o mais recente, seguindo o modelo abaix
 ### 28/11 (sábado): feature BDD de agendamento (2ª meta do dia, feita em 26/11, adiantada; branch `issue-2811`)
 
 **Resultado:** Concluído
-**Horas:** a preencher, de 0,5 h planejada
+**Horas:** 31 min de 0,5 h planejada
 **Tarefas:** 1 de 1
 **Pronto quando:** atendido. A feature de agendamento roda no `./mvnw verify`, com a disputa pelo mesmo horário comprovada por HTTP
 
@@ -503,7 +485,7 @@ Um registro por dia, do mais antigo para o mais recente, seguindo o modelo abaix
 ### 28/11 (sábado): testes de carga com Gatling (3ª meta do dia, feita em 26/11, adiantada; branch `issue-2811`)
 
 **Resultado:** Concluído. Os 4 cenários da arquitetura §9.3 ficaram dentro das metas
-**Horas:** a preencher, de 1,5 h planejadas
+**Horas:** 1 h 31 min de 1,5 h planejadas
 **Tarefas:** 1 de 1
 **Pronto quando:** atendido. Em 100 reservas simultâneas no mesmo horário, exatamente uma foi aceita, e os relatórios estão guardados em `artefatos/carga/`
 
@@ -558,7 +540,7 @@ Um registro por dia, do mais antigo para o mais recente, seguindo o modelo abaix
 ### 28/11 (sábado): deploy na nuvem (4ª meta do dia, feita em 26 e 27/11, adiantada; `master`)
 
 **Resultado:** Concluído. A API está no ar com HTTPS, e o feed `.ics` foi assinado no Google Calendar
-**Horas:** a preencher, de 2 h planejadas
+**Horas:** 2 h 01 min de 2 h planejadas
 **Tarefas:** 1 de 1, incluindo a assinatura no Google, pendente da 1ª meta
 **Pronto quando:** atendido. O Swagger abre pelo endereço público (`https://143-95-161-158.sslip.io/swagger-ui.html`), e a regra de exatamente uma reserva aceita já tinha sido comprovada no Gatling
 
@@ -612,7 +594,7 @@ Um registro por dia, do mais antigo para o mais recente, seguindo o modelo abaix
 ### 28/11 (sábado): deploy automático pelo GitHub Actions (fora do plano, feito em 27/11; `master`)
 
 **Resultado:** Concluído
-**Horas:** a preencher (não planejado)
+**Horas:** incluídas nas horas da 4ª meta de 28/11 (não planejado)
 **Tarefas:** fora do plano
 **Pronto quando:** atendido. O `Imagem` da `b8ff5da` disparou o Deploy sozinho, que esperou o CI do commit, trocou a API na VPS para `b8ff5da` e passou no smoke test. O fluxo de ponta a ponta pelo endereço público passou com 38 de 38
 

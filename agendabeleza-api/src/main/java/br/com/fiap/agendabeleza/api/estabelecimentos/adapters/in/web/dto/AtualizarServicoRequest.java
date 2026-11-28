@@ -11,6 +11,9 @@ import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Positive;
 import jakarta.validation.constraints.Size;
 
+/**
+ * Corpo da atualização de um serviço, que também o ativa ou desativa.
+ */
 public record AtualizarServicoRequest(
 		@NotBlank @Size(max = 120) String nome,
 		String descricao,

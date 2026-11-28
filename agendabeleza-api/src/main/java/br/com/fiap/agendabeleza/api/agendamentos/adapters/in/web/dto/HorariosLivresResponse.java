@@ -8,6 +8,10 @@ import java.util.List;
 import br.com.fiap.agendabeleza.api.agendamentos.application.usecase.HorariosLivres;
 import io.swagger.v3.oas.annotations.media.Schema;
 
+/**
+ * Resposta da consulta de horários livres: os inícios possíveis, em passos de 15 minutos, no fuso do
+ * estabelecimento.
+ */
 public record HorariosLivresResponse(
 		LocalDate data,
 		@Schema(description = "Fuso do estabelecimento", example = "America/Sao_Paulo") String fuso,

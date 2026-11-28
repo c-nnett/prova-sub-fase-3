@@ -10,6 +10,9 @@ import br.com.fiap.agendabeleza.api.estabelecimentos.domain.HorarioFuncionamento
 import io.swagger.v3.oas.annotations.media.Schema;
 import jakarta.validation.constraints.NotNull;
 
+/**
+ * Horário de funcionamento de um dia da semana, no fuso do estabelecimento.
+ */
 public record HorarioDto(
 		@NotNull @Schema(example = "MONDAY") DayOfWeek diaSemana,
 		@NotNull @JsonFormat(pattern = "HH:mm") @Schema(type = "string", example = "09:00") LocalTime abreAs,

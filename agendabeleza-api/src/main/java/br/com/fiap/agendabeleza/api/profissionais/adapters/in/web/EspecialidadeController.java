@@ -11,6 +11,9 @@ import br.com.fiap.agendabeleza.api.profissionais.application.usecase.ListarEspe
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
 
+/**
+ * Consulta pública do catálogo de especialidades.
+ */
 @RestController
 @RequestMapping("/api/v1/especialidades")
 @Tag(name = "Especialidades", description = "Catálogo de especialidades dos profissionais")

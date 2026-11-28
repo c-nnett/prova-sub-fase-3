@@ -7,6 +7,9 @@ import java.util.UUID;
 import br.com.fiap.agendabeleza.api.estabelecimentos.domain.Estabelecimento;
 import io.swagger.v3.oas.annotations.media.Schema;
 
+/**
+ * Detalhes de um estabelecimento: cadastro, endereço, fuso, horários, fotos e a média das avaliações.
+ */
 public record EstabelecimentoResponse(
 		UUID id,
 		UUID gestorId,

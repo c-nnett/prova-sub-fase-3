@@ -7,6 +7,9 @@ import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
 
+/**
+ * Corpo do cadastro de um profissional.
+ */
 public record ProfissionalRequest(
 		@Schema(description = "Login do profissional, quando ele tiver um. Permite que ele mesmo altere o perfil")
 		UUID usuarioId,

@@ -10,6 +10,9 @@ import br.com.fiap.agendabeleza.api.agendamentos.domain.ResumoDaAgenda;
 import br.com.fiap.agendabeleza.api.agendamentos.domain.StatusAgendamento;
 import io.swagger.v3.oas.annotations.media.Schema;
 
+/**
+ * Resumo da agenda do estabelecimento num período: total, quantidade por status e receitas realizada e prevista.
+ */
 public record ResumoDaAgendaResponse(
 		@Schema(description = "Primeiro dia, no fuso do estabelecimento") LocalDate de,
 		@Schema(description = "Último dia, inclusivo") LocalDate ate,

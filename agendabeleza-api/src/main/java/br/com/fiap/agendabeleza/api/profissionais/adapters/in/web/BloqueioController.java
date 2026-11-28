@@ -26,6 +26,10 @@ import io.swagger.v3.oas.annotations.Parameter;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
 
+/**
+ * Rotas dos bloqueios de agenda de um profissional: ausências pontuais que deixam de aparecer nos horários
+ * livres. Só o gestor do estabelecimento ou o próprio profissional alteram.
+ */
 @RestController
 @RequestMapping("/api/v1/profissionais/{profissionalId}/bloqueios")
 @Tag(name = "Bloqueios", description = "Ausências pontuais do profissional, descontadas dos horários livres")

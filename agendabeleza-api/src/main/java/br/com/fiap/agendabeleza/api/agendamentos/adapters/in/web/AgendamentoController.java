@@ -25,6 +25,10 @@ import io.swagger.v3.oas.annotations.Parameter;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
 
+/**
+ * Rotas do cliente sobre os agendamentos: reservar um horário, listar os próprios agendamentos e consultar um
+ * deles. A reserva responde 201, 409 se o horário já estiver ocupado e 422 se ele estiver fora do atendimento.
+ */
 @RestController
 @RequestMapping("/api/v1/agendamentos")
 @Tag(name = "Agendamentos", description = "Reserva de horários e consulta dos agendamentos")

@@ -178,10 +178,10 @@ BDD fica restrito aos fluxos principais: estabelecimento, agendamento e avaliaç
 
 #### Dom 29/11 (5,5h): documentação, Relatório e envio
 
-- [ ] Gerar o Javadoc e revisar o Swagger (0,5h).
-- [ ] Escrever a Documentação Técnica e o Relatório Técnico a partir do diário: tecnologias, desafios, soluções, Clean Architecture, qualidade e as decisões da seção 2 (2,5h).
-- [ ] Testar o README em um clone limpo e abrir o GitHub em janela anônima (0,5h).
-- [ ] Montar o PDF, conferir com a seção 6 e **enviar até as 14h** (0,5h).
+- [x] Gerar o Javadoc e revisar o Swagger (0,5h). Feito em 28/11, adiantado, na `issue-2911`: `maven-javadoc-plugin` com as classes de pacote, Javadoc nas 38 classes que faltavam e publicação no GitHub Pages (`javadoc.yml`, link https://c-nnett.github.io/prova-sub-fase-3/ a partir do merge). No Swagger, os códigos de erro foram documentados em 11 rotas de escrita que não os citavam.
+- [x] Escrever a Documentação Técnica e o Relatório Técnico a partir do diário: tecnologias, desafios, soluções, Clean Architecture, qualidade e as decisões da seção 2 (2,5h). Feito em 28/11: `docs/documentacao-tecnica.md` e `docs/relatorio-tecnico.md`, mais o `README.md` na raiz e o relatório de desenvolvimento com horas, métricas e marcos.
+- [x] Testar o README em um clone limpo e abrir o GitHub em janela anônima (0,5h). Feito em 28/11: clone da `issue-2911` pelo GitHub, `.env` com portas livres e `docker compose -p agendabeleza-clone up --build` (projeto próprio para não reaproveitar o banco local). Saúde `UP`, Swagger e Mailpit 200, o exemplo de `curl` do README respondeu 201 e o fluxo de ponta a ponta passou com 34 de 34. Sem login, repositório, README, PDF e Swagger público responderam 200.
+- [ ] Montar o PDF, conferir com a seção 6 e **enviar até as 14h** (0,5h). PDF montado em 28/11 (`artefatos/entrega-tech-challenge-fase-3.pdf`, 17 páginas, gerado por `docs/pdf/gerar.mjs`) e conferido. Falta o envio no portal, pelo autor.
 
 **Pronto quando:** o portal confirma o envio. As horas restantes (1,5h) ficam para imprevistos.
 
@@ -189,9 +189,9 @@ BDD fica restrito aos fluxos principais: estabelecimento, agendamento e avaliaç
 
 **PDF**
 
-- [ ] Link do repositório GitHub, com acesso público e código completo.
-- [ ] Documentação Técnica do sistema e da API (Swagger e Javadoc).
-- [ ] Relatório Técnico: tecnologias, ferramentas, desafios e soluções, com ênfase em Clean Architecture e qualidade.
+- [x] Link do repositório GitHub, com acesso público e código completo.
+- [x] Documentação Técnica do sistema e da API (Swagger e Javadoc).
+- [x] Relatório Técnico: tecnologias, ferramentas, desafios e soluções, com ênfase em Clean Architecture e qualidade.
 
 **Critérios de avaliação**
 

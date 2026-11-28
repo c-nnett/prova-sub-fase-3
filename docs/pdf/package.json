@@ -1,0 +1,13 @@
+{
+  "name": "agendabeleza-pdf-de-entrega",
+  "private": true,
+  "description": "Gera o PDF de entrega (capa, Documentação Técnica e Relatório Técnico) com o Chrome headless",
+  "type": "module",
+  "scripts": {
+    "gerar": "node gerar.mjs"
+  },
+  "dependencies": {
+    "marked": "18.3.0",
+    "mermaid": "12.4.0"
+  }
+}

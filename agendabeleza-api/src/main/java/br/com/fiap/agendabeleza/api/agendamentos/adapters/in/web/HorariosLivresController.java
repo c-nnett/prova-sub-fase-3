@@ -16,6 +16,10 @@ import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.Parameter;
 import io.swagger.v3.oas.annotations.tags.Tag;
 
+/**
+ * Consulta pública dos horários livres de um profissional para um serviço em uma data, no fuso do
+ * estabelecimento.
+ */
 @RestController
 @RequestMapping("/api/v1")
 @Tag(name = "Agendamentos", description = "Horários livres, reservas e gestão da agenda")

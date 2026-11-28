@@ -35,6 +35,10 @@ import io.swagger.v3.oas.annotations.Parameter;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
 
+/**
+ * Rotas do perfil dos profissionais: cadastro, especialidades, serviços com tarifa e jornada semanal. As
+ * alterações são do gestor do estabelecimento ou do próprio profissional.
+ */
 @RestController
 @RequestMapping("/api/v1")
 @Tag(name = "Profissionais", description = "Perfil, especialidades, serviços com tarifa e jornada semanal")
@@ -42,7 +46,9 @@ class ProfissionalController {
 
 	private static final String USUARIO = "X-Usuario-Id";
 	private static final String DESCRICAO_USUARIO = "Identificador do usuário que faz a operação";
-	private static final String GESTOR_OU_PROPRIO = "Gestor do estabelecimento ou o próprio profissional.";
+	private static final String GESTOR_OU_PROPRIO = "Gestor do estabelecimento ou o próprio profissional. Responde 400 "
+			+ "com corpo inválido ou sem o cabeçalho do usuário, 403 para os demais usuários, 404 se o profissional não "
+			+ "existir e 422 se uma regra for violada.";
 
 	private final CadastrarProfissionalUseCase cadastrar;
 	private final ListarProfissionaisUseCase listar;
@@ -109,7 +115,8 @@ class ProfissionalController {
 
 	@PutMapping("/profissionais/{id}/especialidades")
 	@Operation(summary = "Define as especialidades",
-			description = "Substitui todas. Os ids vêm de GET /especialidades. " + GESTOR_OU_PROPRIO)
+			description = "Substitui todas. Os ids vêm de GET /especialidades; um id desconhecido dá 422. "
+					+ GESTOR_OU_PROPRIO)
 	ProfissionalResponse definirEspecialidades(
 			@PathVariable UUID id,
 			@Parameter(description = DESCRICAO_USUARIO) @RequestHeader(USUARIO) UUID usuarioId,

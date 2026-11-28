@@ -1,0 +1,3 @@
+# Dependências e HTML intermediário do gerador do PDF
+node_modules/
+entrega.html

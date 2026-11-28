@@ -29,6 +29,10 @@ import io.swagger.v3.oas.annotations.Parameter;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
 
+/**
+ * Rotas dos serviços oferecidos por um estabelecimento. Cadastrar e atualizar são só do gestor; a listagem é
+ * pública.
+ */
 @RestController
 @RequestMapping("/api/v1/estabelecimentos/{estabelecimentoId}/servicos")
 @Tag(name = "Serviços", description = "Serviços oferecidos pelos estabelecimentos")
@@ -47,7 +51,8 @@ class ServicoController {
 	}
 
 	@PostMapping
-	@Operation(summary = "Cadastra um serviço", description = "Somente o gestor do estabelecimento.")
+	@Operation(summary = "Cadastra um serviço", description = "Somente o gestor do estabelecimento. "
+			+ "Responde 400 com corpo inválido ou sem o cabeçalho do usuário, 403 para quem não é o gestor, 404 se o estabelecimento não existir e 422 se uma regra do serviço for violada.")
 	ResponseEntity<ServicoResponse> cadastrar(
 			@PathVariable UUID estabelecimentoId,
 			@Parameter(description = DESCRICAO_USUARIO) @RequestHeader(USUARIO) UUID usuarioId,
@@ -66,7 +71,9 @@ class ServicoController {
 	}
 
 	@PutMapping("/{servicoId}")
-	@Operation(summary = "Atualiza um serviço", description = "Também ativa ou desativa. Somente o gestor.")
+	@Operation(summary = "Atualiza um serviço", description = "Também ativa ou desativa. Somente o gestor. "
+			+ "Responde 400 com corpo inválido ou sem o cabeçalho do usuário, 403 para quem não é o gestor, 404 se o "
+			+ "estabelecimento ou o serviço não existirem e 422 se uma regra do serviço for violada.")
 	ServicoResponse atualizar(
 			@PathVariable UUID estabelecimentoId,
 			@PathVariable UUID servicoId,
